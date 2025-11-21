@@ -1,0 +1,232 @@
+:root {
+  --brand: #0b5e2f; /* primary */
+  --accent: #f6a623;
+  --bg: #64b4f6;
+  --text: #222;
+  --card: #fff;
+  --max-width: 1100px;
+}
+
+/* Base styling */
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Container */
+.container {
+  max-width: var(--max-width);
+  margin: 2rem auto;
+  padding: 1rem;
+  background: var(--card);
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* ===== HORIZONTAL CATEGORY ROW ===== */
+.category-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 1rem;
+  margin: 2rem auto;
+  max-width: 95%;
+}
+
+.category-card {
+  position: relative;
+  min-width: 250px;
+  height: 280px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  flex: 0 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.overlay:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.overlay h2 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+/* White “Shop Now” Button */
+.btn.white {
+  background: #fff;
+  color: #000;
+  border-radius: 50px;
+  padding: 0.6rem 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn.white:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Scrollbar Styling (optional) */
+.category-row::-webkit-scrollbar {
+  height: 8px;
+}
+.category-row::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem; /* space between the links */
+  padding: 1.5rem 2rem;
+  background: var(--card);
+  box-shadow: 0 2px 6px rgb(255, 255, 255);
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+/* Product grid */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background: var(--card);
+  padding: 5rem;
+  border-radius: 5px;
+  flex: 1 1 220px;
+  max-width: 300px;
+  box-shadow: 0 1px 3px rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+   margin:  10rem;
+}
+
+.btn:hover {
+  background: #094d26;
+}
+
+.btn.outline {
+  background: transparent;
+  color: var(--brand);
+  border: 2px solid var(--brand);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid #ddd;
+}
+
+/* Responsive layout */
+@media (min-width: 800px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    text-align: left;
+  }
+
+  .product-grid {
+    gap: 1.5rem;
+  }
+}
+
+/* Accessibility */
+button:focus,
+input:focus {
+  outline: 3px solid #ffe08a;
+}
+
+.logo img {
+  height: 60px; /* adjust as needed */
+  width: auto;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between; /* keeps logo left and links right */
+  align-items: center;
+  padding: 1.2rem 4rem;
+  background: var(--card);
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+.nav nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* space between links */
+}
+.logo img {
+  height: 85px; /* increased from 60px */
+  width: auto;
+  display: block;
+}

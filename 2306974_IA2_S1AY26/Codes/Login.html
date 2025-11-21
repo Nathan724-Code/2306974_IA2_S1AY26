@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login — Rugby Gear</title>
+  <link rel="stylesheet" href="../Style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="logo">
+      <a href="Index.html">
+        <img src="../Assests/logo.jpg" alt="Rugby Store logo">
+      </a>
+    </div>
+    <nav>
+      <a href="Index.html">Home</a>
+      <a href="Product.html">Products</a>
+      <a href="About.html">About Us</a>
+      <a href="Login.html" class="active">Login</a>
+      <a href="Cart.html">Cart <span id="cart-count-top" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="auth container">
+    <h2>Login</h2>
+    <form id="login-form">
+      <label>Username
+        <input type="text" id="login-username" required>
+      </label>
+      <label>Password
+        <input type="password" id="login-password" required>
+      </label>
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <p>Don't have an account? <a href="Register.html">Register here</a></p>
+  </main>
+
+  <script src="Script.js"></script>
+</body>
+</html>

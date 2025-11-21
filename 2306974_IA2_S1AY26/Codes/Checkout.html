@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rugby Gear — Home</title>
+  <link rel="stylesheet" href="../Style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo"><img src="../Assests/logo.jpg" alt="Rugby Store logo"></div>
+   <nav class="nav">
+  <a href="Index.html">Home</a>
+  <a href="Product.html">Products</a>
+  <a href="About.html">About Us</a>
+  <a href="Login.html">Login</a>
+  <a href="Cart.html">Cart </a>
+</nav>
+  </header>
+
+
+<main class="container">
+<h2>Checkout</h2>
+<section id="checkout-summary"></section>
+
+
+<form id="shipping-form">
+<label>Full name<input type="text" id="ship-name" required></label>
+<label>Address<textarea id="ship-address" required></textarea></label>
+<label>Amount being paid<input type="number" id="ship-amount" step="0.01" required></label>
+
+
+<div class="checkout-buttons">
+<button type="button" id="confirm-btn" class="btn">Confirm</button>
+<button type="button" id="clear-cart" class="btn ">Cancel</button>
+<button type="button" id="close-btn" class="btn">Close</button>
+</div>
+</form>
+
+
+<div id="checkout-messages"></div>
+</main>
+
+
+<script src="Script.js"></script>
+</body>
+</html>
